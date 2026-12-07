@@ -1,5 +1,9 @@
 # ARHO Backend
 
+**This is the archived and read-only repository for old ARHO backend. Current ARHO backend development happens in the repository (https://github.com/GispoCoding/arho).**
+
+--
+
 [![Tests](https://github.com/GispoCoding/arho-backend/actions/workflows/tests.yml/badge.svg)](https://github.com/GispoCoding/arho-backend/actions/workflows/tests.yml)
 [![Code-style](https://github.com/GispoCoding/arho-backend/actions/workflows/code-style.yml/badge.svg)](https://github.com/GispoCoding/arho-backend/actions/workflows/code-style.yml)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://github.com/pre-commit/pre-commit)
